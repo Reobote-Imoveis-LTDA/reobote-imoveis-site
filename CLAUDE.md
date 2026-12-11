@@ -39,7 +39,9 @@ Trabalhe sempre em uma branch nova e nunca direto na `main`.
 - Dados que ele deve enviar: tipo (apartamento ou casa), categoria, nome, preço, descrição e nomes das imagens.
   Se faltar algo, peça. Não invente informação.
 - Categorias aceitas: "Imóveis em Guarulhos" (vai em `IMOVEIS`) e "Imóveis para alugar" (vai em `ALUGUEIS`, com `alug: true`).
-  O "Imóvel em destaque" é fixo no código do site (card da seção de destaque): trocar o destaque é com o Bruno.
+  "Imóvel em destaque" = o imóvel de VENDA marcado com `destaque: true` em `IMOVEIS` (aparece na seção de destaque da home).
+  Deve existir `destaque: true` em UM único imóvel: ao trocar, tire o campo do imóvel anterior e ponha no novo.
+  Imóvel para alugar não pode ser o destaque.
 - Código `ref`: o próximo da sequência, `REO-` + 4 dígitos, olhando o maior `ref` existente em `imoveis.js`
   (venda e aluguel juntos). Nunca reutilize o número de um imóvel removido.
 - Siga exatamente o formato dos imóveis que já existem em `imoveis.js` (campos id, ref, cat, tipo, local, cidade, end,

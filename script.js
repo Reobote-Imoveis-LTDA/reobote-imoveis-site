@@ -245,7 +245,7 @@ aplicarFiltro();
 mobile.addEventListener('change', () => { distribuir(); aplicarFiltro(); });
 
 // Imóvel em destaque: mesma galeria e mesmos detalhes do pop-up
-const feat = IMOVEIS.find(p => p.id === 'casa-alto-padrao');
+const feat = IMOVEIS.find(p => p.destaque) || IMOVEIS[0];
 const featInfo = document.querySelector('.feature-info');
 featInfo.innerHTML = `
   <p class="eyebrow">Imóvel em destaque</p>

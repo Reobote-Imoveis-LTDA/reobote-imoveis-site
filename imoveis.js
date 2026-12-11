@@ -1,10 +1,10 @@
 // DADOS DOS IMÓVEIS — única parte do site editável pelo cliente (ver CLAUDE.md).
 // Imóveis. Padrão por imóvel: id, cat (Casa|Apartamento), tipo, local, cidade, end, preco,
-// stats (3 itens), fotos, desc (1 frase), dif (destaques curtos) e cond (condições de pagamento).
+// destaque: true (em UM imóvel de venda só) = imóvel em destaque da home. stats (3 itens), fotos, desc (1 frase), dif (destaques curtos) e cond (condições de pagamento).
 const fts = (slug, n) => Array.from({ length: n }, (_, i) => `casas/${slug}-${String(i + 1).padStart(2, '0')}`);
 const G = 'Guarulhos';
 const IMOVEIS = [
-  { id: 'casa-alto-padrao', ref: 'REO-0001', cat: 'Casa', tipo: 'Casa', local: 'Alto Padrão', cidade: G, preco: 'R$ 5.500.000',
+  { id: 'casa-alto-padrao', ref: 'REO-0001', destaque: true, cat: 'Casa', tipo: 'Casa', local: 'Alto Padrão', cidade: G, preco: 'R$ 5.500.000',
     stats: [['bed', 3, 'Suítes'], ['bath', 6, 'Banheiros'], ['car', 6, 'Vagas']],
     fotos: fts('residencia-alto-padrao', 15),
     desc: 'Exclusividade, sofisticação e conforto em cada detalhe.',

@@ -55,6 +55,12 @@ resuma em linguagem simples. Só faça o merge depois de ele dizer claramente "p
 Se ele disser "não faça o merge ainda", pare e pergunte o que está errado. Nada vai ao ar sem o sim dele.
 Depois do merge, avise que o site atualiza em 1 a 5 minutos (Ctrl + F5).
 
+**Desfazer uma publicação:** se ele pedir para desfazer a última publicação, localize o último PR mesclado
+(`gh pr list --state merged --limit 1`) e confira os arquivos que ele alterou. Se tocou SÓ em `imoveis.js` e fotos
+permitidas, crie uma branch, reverta esse PR (`git revert`) e abra um novo PR, mostre o que será desfeito em linguagem
+simples e só faça o merge com o sim dele. Se o último PR mexeu em qualquer outro arquivo (trabalho do Bruno), NÃO reverta:
+responda 'Essa publicação inclui mudanças que só o Bruno pode desfazer. Fale com o Bruno.'
+
 ## Para o Bruno (administrador)
 
 As travas locais (`.claude/settings.json` e `.claude/hooks/guard.sh`) não valem quando a variável de ambiente

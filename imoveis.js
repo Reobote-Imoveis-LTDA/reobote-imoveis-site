@@ -120,7 +120,7 @@ const IMOVEIS = [
     desc: 'Alto padrão, completo e com móveis planejados em todos os cômodos.',
     dif: [['bed', '3 suítes amplas e lavabo'], ['sofa', 'Sala integrada de jantar e TV'], ['grill', 'Sacada grande com área gourmet'], ['cabinet', 'Móveis planejados'], ['shield', 'Portas principais blindadas'], ['box', 'Lavanderia e dispensa']],
     cond: ['Condomínio R$ 1.550', 'IPTU R$ 258/mês'] },
-  { id: 'casa-bom-jesus-da-lapa', ref: 'REO-0021', cat: 'Casa', tipo: 'Casa Completa linda', local: 'Vila Nova Bonsucesso', cidade: G,
+  { id: 'casa-bom-jesus-da-lapa', ref: 'REO-0021', cat: 'Casa', tipo: 'Casa', local: 'Vila Nova Bonsucesso', cidade: G,
     end: 'Av. Bom Jesus da Lapa, 311 – Vila Nova Bonsucesso', preco: 'R$ 600.000',
     stats: [['bed', 2, 'Quartos'], ['bath', 2, 'Banheiros'], ['car', 1, 'Vaga']],
     fotos: fts('reo-0021', 5),

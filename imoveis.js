@@ -119,7 +119,14 @@ const IMOVEIS = [
     fotos: fts('ap-cidade-maia-2', 19),
     desc: 'Alto padrão, completo e com móveis planejados em todos os cômodos.',
     dif: [['bed', '3 suítes amplas e lavabo'], ['sofa', 'Sala integrada de jantar e TV'], ['grill', 'Sacada grande com área gourmet'], ['cabinet', 'Móveis planejados'], ['shield', 'Portas principais blindadas'], ['box', 'Lavanderia e dispensa']],
-    cond: ['Condomínio R$ 1.550', 'IPTU R$ 258/mês'] }
+    cond: ['Condomínio R$ 1.550', 'IPTU R$ 258/mês'] },
+  { id: 'casa-bom-jesus-da-lapa', ref: 'REO-0021', cat: 'Casa', tipo: 'Casa', local: 'Vila Nova Bonsucesso', cidade: G,
+    end: 'Av. Bom Jesus da Lapa, 311 – Vila Nova Bonsucesso', preco: 'R$ 600.000',
+    stats: [['bed', 2, 'Quartos'], ['bath', 2, 'Banheiros'], ['car', 1, 'Vaga']],
+    fotos: fts('reo-0021', 5),
+    desc: 'Casa com 2 quartos, varanda e vaga de garagem, em terreno de 5x30.',
+    dif: [['bed', '2 quartos'], ['sofa', 'Sala e varanda'], ['utensils', 'Cozinha'], ['bath', '2 banheiros'], ['box', 'Lavanderia'], ['car', 'Vaga de garagem'], ['user', 'Aceita pet'], ['area', 'Terreno de 5x30']],
+    cond: ['Aceita financiamento'] }
 ];
 // Imóveis para alugar. Mesmo padrão dos de venda; `preco` já é o valor mensal e `cond` diz o que está incluso.
 const ftsA = (slug, n) => Array.from({ length: n }, (_, i) => `alugueis/${slug}-${String(i + 1).padStart(2, '0')}`);
